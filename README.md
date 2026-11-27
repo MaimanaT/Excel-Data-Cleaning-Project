@@ -30,6 +30,9 @@ Neurology generated the highest total billing revenue (71,267).
 Cardiology generated the lowest (58,035).
 <img width="1600" height="900" alt="WhatsApp Image 2026-10-30 at 7 52 43 PM" src="https://github.com/user-attachments/assets/0bd54efd-ee3f-43a7-bb4d-d7f5ab63e216" />
 
-<img width="1134" height="581" alt="Capture" src="https://github.com/user-attachments/assets/586c8c00-6d41-4c54-9f60-5295bf1f5e5e" />
+<img width="1570" height="823" alt="Portfolio2" src="https://github.com/user-attachments/assets/01bead57-952f-4faf-b818-59f2906947e8" />
+
+<img width="1062" height="798" alt="Potfolio3" src="https://github.com/user-attachments/assets/e4d02af8-8149-4008-8fb2-4a34c7f9cce8" />
+
 
 <img width="1083" height="739" alt="Portfolio1" src="https://github.com/user-attachments/assets/984291e2-6ea1-457e-bbc0-5a53a8039d0f" />
