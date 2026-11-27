@@ -22,6 +22,7 @@ The Messy Data: The raw dataset contained inconsistent date formats, missing val
 <img width="1600" height="900" alt="WhatsApp Image 2026-10-30 at 7 52 43 PM" src="https://github.com/user-attachments/assets/0bd54efd-ee3f-43a7-bb4d-d7f5ab63e216" />
 
 
+
 **2. The Clean Data**
 
 
@@ -29,6 +30,7 @@ The Messy Data: The raw dataset contained inconsistent date formats, missing val
 
 
 <img width="1062" height="798" alt="Potfolio3" src="https://github.com/user-attachments/assets/e4d02af8-8149-4008-8fb2-4a34c7f9cce8" />
+
 
 
 **3. The Dashboard**
